@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Spark checkpoints
+checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
